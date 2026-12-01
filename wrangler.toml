@@ -1,0 +1,6 @@
+name = "maria-ai"
+main = "worker.js"
+compatibility_date = "2026-11-30"
+
+[vars]
+ADMIN_PASSWORD = "5274100"
